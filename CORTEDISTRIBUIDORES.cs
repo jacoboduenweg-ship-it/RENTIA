@@ -16,7 +16,7 @@ namespace ValesOro
     public partial class CORTEDISTRIBUIDORES : Common
     {
 
-        SqlConnection cn = new SqlConnection("Data Source=169.197.183.51; Initial Catalog=RENTIA; User Id=vales; Password=Mz374wjsRvMp; MultipleActiveResultSets=true;");
+        SqlConnection cn = new SqlConnection("Data Source=; Initial Catalog=; User Id=; Password=; MultipleActiveResultSets=true;");
 
 
         public CORTEDISTRIBUIDORES()
