@@ -17,7 +17,7 @@ namespace ValesOro
     public partial class Common : Form
     {
         #region - Variables and Objects -
-        const string SecurityKey = "Pr3m10M4y0R";
+        const string SecurityKey = "";
         protected const string PhotographPrefix = "IMG";
         protected const string PhotographCredentialFront = "CF";
         protected const string PhotographCredentialBack = "CT";
@@ -38,7 +38,7 @@ namespace ValesOro
         protected string CryptAsPW(string toEncrypt)
         {
             string crypted = string.Empty;
-            const string TEXT = "A1!%3aC5&*Bnfue%wmmkI(0aCv#2Jmld!baHierrtL;P{anYrhUuuS&mNbyswwjdjOJjjaoioC,rU*889A76";
+            const string TEXT = "";
                                  
             for (int i = 0; i < toEncrypt.Length; i++)
                 crypted += Convert.ToChar((int)Convert.ToChar(toEncrypt.Substring(i, 1)) + (int)Convert.ToChar(TEXT.Substring(i, 1)) - (int)Convert.ToChar(TEXT.Substring(i + 1, 1)));
@@ -81,7 +81,7 @@ namespace ValesOro
 
                 FtpWebRequest request = (FtpWebRequest)WebRequest.Create(ftpFilename);
                 request.Method = WebRequestMethods.Ftp.UploadFile;
-                request.Credentials = new NetworkCredential(Settings.Default.UserFTP, "@Mz374wjs");
+                request.Credentials = new NetworkCredential(Settings.Default.UserFTP, "@");
                 Stream ftpStream = request.GetRequestStream();
                 FileStream file = File.OpenRead(localFilename);
                 int length = 1024;
@@ -118,11 +118,11 @@ namespace ValesOro
                     if (rutaFoto.Contains(ImagesPath))
                         rutaFotoFTP = rutaFoto.Remove(0, ImagesPath.Length);
 
-                    string ftpFilename = string.Format("ftp://{0}/{1}", "169.197.183.51", rutaFotoFTP);
+                    string ftpFilename = string.Format("ftp://{0}/{1}", "", rutaFotoFTP);
 
                     FtpWebRequest request = (FtpWebRequest)WebRequest.Create(new Uri(ftpFilename));
                     request.Method = WebRequestMethods.Ftp.DownloadFile;
-                    request.Credentials = new NetworkCredential(Settings.Default.UserFTP, "@Mz374wjs");
+                    request.Credentials = new NetworkCredential(Settings.Default.UserFTP, "@");
                     request.UseBinary = true;
                     request.UsePassive = true;
 
