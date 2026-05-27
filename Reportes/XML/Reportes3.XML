@@ -1,0 +1,59 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="PeriodosPagoPagare" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="PeriodosPagoPagare" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Table1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="iddistribuidor" type="xs:int" minOccurs="0" />
+              <xs:element name="numdistribuidor" type="xs:int" minOccurs="0" />
+              <xs:element name="nombredistribuidor" type="xs:string" minOccurs="0" />
+              <xs:element name="nombresimple" type="xs:string" minOccurs="0" />
+              <xs:element name="idpagare" type="xs:int" minOccurs="0" />
+              <xs:element name="idvale" type="xs:int" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="folio" type="xs:string" minOccurs="0" />
+              <xs:element name="vencimiento" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="prestamo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="usuario" type="xs:string" minOccurs="0" />
+              <xs:element name="realizoprestamo" type="xs:string" minOccurs="0" />
+              <xs:element name="pagare" type="xs:string" minOccurs="0" />
+              <xs:element name="razonsocial" type="xs:string" minOccurs="0" />
+              <xs:element name="idcliente" type="xs:int" minOccurs="0" />
+              <xs:element name="nombre" type="xs:string" minOccurs="0" />
+              <xs:element name="domicilio" type="xs:string" minOccurs="0" />
+              <xs:element name="telefono" type="xs:string" minOccurs="0" />
+              <xs:element name="numidentificacion" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table2">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idempresa" type="xs:unsignedByte" minOccurs="0" />
+              <xs:element name="idpagare" type="xs:int" minOccurs="0" />
+              <xs:element name="idsucursal" type="xs:short" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="pago" type="xs:decimal" minOccurs="0" />
+              <xs:element name="interes" type="xs:decimal" minOccurs="0" />
+              <xs:element name="capital" type="xs:decimal" minOccurs="0" />
+              <xs:element name="montoprestamo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="montoprestamototal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="montointeres" type="xs:decimal" minOccurs="0" />
+              <xs:element name="montointeresmensual" type="xs:decimal" minOccurs="0" />
+              <xs:element name="interesquincenal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="interesmensual" type="xs:decimal" minOccurs="0" />
+              <xs:element name="status" type="xs:string" minOccurs="0" />
+              <xs:element name="numquincenas" type="xs:short" minOccurs="0" />
+              <xs:element name="numpago" type="xs:short" minOccurs="0" />
+              <xs:element name="idrecibo" type="xs:int" minOccurs="0" />
+              <xs:element name="idrecibo2" type="xs:int" minOccurs="0" />
+              <xs:element name="fechapago" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

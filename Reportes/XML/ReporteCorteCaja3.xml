@@ -1,0 +1,90 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="CorteCaja" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="CorteCaja" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="CorteCaja">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idsucursal" type="xs:short" minOccurs="0" />
+              <xs:element name="razonsocial" type="xs:string" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="saldoinicial" type="xs:decimal" minOccurs="0" />
+              <xs:element name="saldofinal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="totalcorte" type="xs:decimal" minOccurs="0" />
+              <xs:element name="efectivorecibido" type="xs:decimal" minOccurs="0" />
+              <xs:element name="diferencia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="fechacierre" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="entrego" type="xs:string" minOccurs="0" />
+              <xs:element name="fechaentrega" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="recibio" type="xs:string" minOccurs="0" />
+              <xs:element name="fecharecibido" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="egresoefectivo" type="xs:int" minOccurs="0" />
+              <xs:element name="ingresoefectivo" type="xs:int" minOccurs="0" />
+              <xs:element name="vales" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Denominaciones">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idempresa" type="xs:short" minOccurs="0" />
+              <xs:element name="idcortecaja" type="xs:int" minOccurs="0" />
+              <xs:element name="idsucursal" type="xs:short" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="idcaja" type="xs:short" minOccurs="0" />
+              <xs:element name="iddetalle" type="xs:short" minOccurs="0" />
+              <xs:element name="cantidad" type="xs:decimal" minOccurs="0" />
+              <xs:element name="moneda" type="xs:decimal" minOccurs="0" />
+              <xs:element name="tipomoneda" type="xs:short" minOccurs="0" />
+              <xs:element name="status" type="xs:string" minOccurs="0" />
+              <xs:element name="ultimamodificacion" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="dollar" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PagosAbonos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="concepto" type="xs:string" minOccurs="0" />
+              <xs:element name="iva" type="xs:decimal" minOccurs="0" />
+              <xs:element name="cantidad2" type="xs:decimal" minOccurs="0" />
+              <xs:element name="totaliva" type="xs:decimal" minOccurs="0" />
+              <xs:element name="totalpagado" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Vales">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="cantidad" type="xs:decimal" minOccurs="0" />
+              <xs:element name="totalpagado" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="MovimientosIngreso">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="movimiento" type="xs:string" minOccurs="0" />
+              <xs:element name="descripcion" type="xs:string" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="cantidad" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="MovimientosEgreso">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="movimiento" type="xs:string" minOccurs="0" />
+              <xs:element name="descripcion" type="xs:string" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="cantidad" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

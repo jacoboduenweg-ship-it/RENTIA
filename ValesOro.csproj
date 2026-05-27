@@ -1,0 +1,1310 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D210F450-46F9-4D94-8D88-CD540D0A031A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ValesOro</RootNamespace>
+    <AssemblyName>ValesOro</AssemblyName>
+    <TargetFrameworkVersion>v4.5.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>
+    </ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>ValesOro.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoWin32Manifest>true</NoWin32Manifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v17.1.UI, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Xpo.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v17.1.Wizard, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v17.1.Core, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraLayout.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraNavBar.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPrinting.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.CodeParser.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v17.1.Export, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v17.1.Extensions, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v17.1.Service, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v17.1.Web, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v17.1.Web.Azure, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraVerticalGrid.v17.1, Version=17.1.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Google.Apis, Version=1.40.2.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Apis.1.40.2\lib\net45\Google.Apis.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Auth, Version=1.40.2.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Apis.Auth.1.40.2\lib\net45\Google.Apis.Auth.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Auth.PlatformServices, Version=1.40.2.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Apis.Auth.1.40.2\lib\net45\Google.Apis.Auth.PlatformServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Core, Version=1.40.2.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Apis.Core.1.40.2\lib\net45\Google.Apis.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Drive.v2, Version=1.40.2.1649, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Apis.Drive.v2.1.40.2.1649\lib\net45\Google.Apis.Drive.v2.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Drive.v3, Version=1.40.2.1649, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Apis.Drive.v3.1.40.2.1649\lib\net45\Google.Apis.Drive.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.PlatformServices, Version=1.40.2.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Apis.1.40.2\lib\net45\Google.Apis.PlatformServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Logging, Version=1.1.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Logging.1.1.2\lib\net451\Microsoft.IdentityModel.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Tokens, Version=5.1.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.IdentityModel.Tokens.5.1.2\lib\net451\Microsoft.IdentityModel.Tokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.900.148\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.900.148\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.900.148\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.900.148\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebDesign, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.900.148\lib\net40\Microsoft.ReportViewer.WebDesign.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.900.148\lib\net40\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.900.148\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.SqlServer.Types.14.0.1016.290\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.10.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Seguridad, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Seguridad.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.IdentityModel.Tokens.Jwt, Version=5.1.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\System.IdentityModel.Tokens.Jwt.5.1.2\lib\net451\System.IdentityModel.Tokens.Jwt.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Twilio, Version=5.62.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\Twilio.5.62.0\lib\net451\Twilio.dll</HintPath>
+    </Reference>
+    <Reference Include="WhatsAppApi, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\WhatsAppAPI.15.4.29\lib\net40\WhatsAppApi.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccesoDatos.cs" />
+    <Compile Include="Actualizar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Actualizar.Designer.cs">
+      <DependentUpon>Actualizar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AgregarUsuarioApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AgregarUsuarioApp.Designer.cs">
+      <DependentUpon>AgregarUsuarioApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Alertas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Alertas.Designer.cs">
+      <DependentUpon>Alertas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AlertasApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AlertasApp.Designer.cs">
+      <DependentUpon>AlertasApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ampliarplazo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ampliarplazo.Designer.cs">
+      <DependentUpon>ampliarplazo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsignarValeApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsignarValeApp.Designer.cs">
+      <DependentUpon>AsignarValeApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsignarVales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsignarVales.Designer.cs">
+      <DependentUpon>AsignarVales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Autorizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Autorizacion.Designer.cs">
+      <DependentUpon>Autorizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bobeda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bobeda.Designer.cs">
+      <DependentUpon>Bobeda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BonosSurtidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BonosSurtidos.Designer.cs">
+      <DependentUpon>BonosSurtidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cajas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cajas.Designer.cs">
+      <DependentUpon>Cajas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cambiarstatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cambiarstatus.Designer.cs">
+      <DependentUpon>cambiarstatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes.Designer.cs">
+      <DependentUpon>Clientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Colonias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Colonias.Designer.cs">
+      <DependentUpon>Colonias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Comisiones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Comisiones.Designer.cs">
+      <DependentUpon>Comisiones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConsultaSaldo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConsultaSaldo.Designer.cs">
+      <DependentUpon>ConsultaSaldo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Conversion.cs" />
+    <Compile Include="CorteDeCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CorteDeCaja.Designer.cs">
+      <DependentUpon>CorteDeCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CORTEDISTRIBUIDORES.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CORTEDISTRIBUIDORES.Designer.cs">
+      <DependentUpon>CORTEDISTRIBUIDORES.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CuentasContabilidad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CuentasContabilidad.Designer.cs">
+      <DependentUpon>CuentasContabilidad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DatoPagosAbonos.cs" />
+    <Compile Include="DatosAvisoC.cs" />
+    <Compile Include="DatosBobeda.cs" />
+    <Compile Include="Datosbonos.cs" />
+    <Compile Include="Datoscajas.cs" />
+    <Compile Include="DatosCapitalInteresxDist.cs" />
+    <Compile Include="Datoscapitalrestante.cs" />
+    <Compile Include="datoscomision.cs" />
+    <Compile Include="datosgenerales.cs" />
+    <Compile Include="DatosIngresosEgresos.cs" />
+    <Compile Include="DatosInteresCapital2.cs" />
+    <Compile Include="DatosLiquidar.cs" />
+    <Compile Include="DatosMovimientos.cs" />
+    <Compile Include="DatosPagareEntregados.cs" />
+    <Compile Include="Datospagosabonos.cs" />
+    <Compile Include="datospenalizacion.cs" />
+    <Compile Include="datospmora.cs" />
+    <Compile Include="datospotorgados.cs" />
+    <Compile Include="datosppersonales.cs" />
+    <Compile Include="datosppmora.cs" />
+    <Compile Include="DatosRelacionRecibosDist.cs" />
+    <Compile Include="datosRelacionReporte.cs" />
+    <Compile Include="datosrelacionxsucursal.cs" />
+    <Compile Include="DatosResumenDist.cs" />
+    <Compile Include="datosValesdiarios.cs" />
+    <Compile Include="DatosValesdiariosSucGenerales.cs" />
+    <Compile Include="DatosValeVirtuales.cs" />
+    <Compile Include="Descuentos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Descuentos.Designer.cs">
+      <DependentUpon>Descuentos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DescuentosGen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DescuentosGen.Designer.cs">
+      <DependentUpon>DescuentosGen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DiasFestivos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DiasFestivos.Designer.cs">
+      <DependentUpon>DiasFestivos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Distribuidoras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Distribuidoras.Designer.cs">
+      <DependentUpon>Distribuidoras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dsDatos.cs">
+      <DependentUpon>dsDatos.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsDatos1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsDatos.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="EstadoCuentaDistribuidora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EstadoCuentaDistribuidora.Designer.cs">
+      <DependentUpon>EstadoCuentaDistribuidora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Excel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Excel.Designer.cs">
+      <DependentUpon>Excel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10.Designer.cs">
+      <DependentUpon>Form10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form11.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form11.Designer.cs">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form12.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form12.Designer.cs">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form13.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form13.Designer.cs">
+      <DependentUpon>Form13.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form4.Designer.cs">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form5.Designer.cs">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form6.Designer.cs">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form7.Designer.cs">
+      <DependentUpon>Form7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form8.Designer.cs">
+      <DependentUpon>Form8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form9.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form9.Designer.cs">
+      <DependentUpon>Form9.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAviso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAviso.Designer.cs">
+      <DependentUpon>FormAviso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDatosAbono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDatosAbono.Designer.cs">
+      <DependentUpon>FormDatosAbono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRecibos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRecibos.Designer.cs">
+      <DependentUpon>FormRecibos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteRelacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteRelacion.Designer.cs">
+      <DependentUpon>FormReporteRelacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormValesDia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormValesDia.Designer.cs">
+      <DependentUpon>FormValesDia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormValesDiaSucursales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormValesDiaSucursales.Designer.cs">
+      <DependentUpon>FormValesDiaSucursales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormValesVirtuales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormValesVirtuales.Designer.cs">
+      <DependentUpon>FormValesVirtuales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IngresosEgresos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IngresosEgresos.Designer.cs">
+      <DependentUpon>IngresosEgresos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InteresCapitalporSucursal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InteresCapitalporSucursal.Designer.cs">
+      <DependentUpon>InteresCapitalporSucursal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InteresCapitalRest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InteresCapitalRest.Designer.cs">
+      <DependentUpon>InteresCapitalRest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InteresCapitalxDist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InteresCapitalxDist.Designer.cs">
+      <DependentUpon>InteresCapitalxDist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InteresCapRest2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InteresCapRest2.Designer.cs">
+      <DependentUpon>InteresCapRest2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LiberarListadosApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LiberarListadosApp.Designer.cs">
+      <DependentUpon>LiberarListadosApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LiquidarPrestamo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LiquidarPrestamo.Designer.cs">
+      <DependentUpon>LiquidarPrestamo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ListadoClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListadoClientes.Designer.cs">
+      <DependentUpon>ListadoClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="listadodist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="listadodist.Designer.cs">
+      <DependentUpon>listadodist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CanjearVale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CanjearVale.Designer.cs">
+      <DependentUpon>CanjearVale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MontoVale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MontoVale.Designer.cs">
+      <DependentUpon>MontoVale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="movimientobobeda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="movimientobobeda.Designer.cs">
+      <DependentUpon>movimientobobeda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="niveles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="niveles.Designer.cs">
+      <DependentUpon>niveles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="nivelesdistribuidoras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="nivelesdistribuidoras.Designer.cs">
+      <DependentUpon>nivelesdistribuidoras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pagares.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pagares.Designer.cs">
+      <DependentUpon>Pagares.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PagaresEntregados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PagaresEntregados.Designer.cs">
+      <DependentUpon>PagaresEntregados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PagosAbonos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PagosAbonos.Designer.cs">
+      <DependentUpon>PagosAbonos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="pagosyabonos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="pagosyabonos.Designer.cs">
+      <DependentUpon>pagosyabonos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Poliza.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Poliza.Designer.cs">
+      <DependentUpon>Poliza.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Principal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Principal.Designer.cs">
+      <DependentUpon>Principal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PRUEBAAAA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRUEBAAAA.Designer.cs">
+      <DependentUpon>PRUEBAAAA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RecibosPagos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RecibosPagos.Designer.cs">
+      <DependentUpon>RecibosPagos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RegresarPagareNormal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegresarPagareNormal.Designer.cs">
+      <DependentUpon>RegresarPagareNormal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RelacionRecibosDist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RelacionRecibosDist.Designer.cs">
+      <DependentUpon>RelacionRecibosDist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RelacionRecibosExpedidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RelacionRecibosExpedidos.Designer.cs">
+      <DependentUpon>RelacionRecibosExpedidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="relacionrecibosxsucursal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="relacionrecibosxsucursal.Designer.cs">
+      <DependentUpon>relacionrecibosxsucursal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporteador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporteador.Designer.cs">
+      <DependentUpon>Reporteador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteBobeda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteBobeda.Designer.cs">
+      <DependentUpon>ReporteBobeda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteCaja.Designer.cs">
+      <DependentUpon>ReporteCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteIngresoEgreso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteIngresoEgreso.Designer.cs">
+      <DependentUpon>ReporteIngresoEgreso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportePEntregados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportePEntregados.Designer.cs">
+      <DependentUpon>ReportePEntregados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteRecibosXSucursal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteRecibosXSucursal.Designer.cs">
+      <DependentUpon>ReporteRecibosXSucursal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTERelacionRecibosDist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTERelacionRecibosDist.Designer.cs">
+      <DependentUpon>REPORTERelacionRecibosDist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteResumenDist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteResumenDist.Designer.cs">
+      <DependentUpon>ReporteResumenDist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\repCorteCaja.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\repCorteCaja.Designer.cs">
+      <DependentUpon>repCorteCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\repEstadoDeCuentaDistribuidora.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\repEstadoDeCuentaDistribuidora.Designer.cs">
+      <DependentUpon>repEstadoDeCuentaDistribuidora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\repMovimientosCaja.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\repMovimientosCaja.Designer.cs">
+      <DependentUpon>repMovimientosCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\repPeriodosPagoPagare.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\repPeriodosPagoPagare.Designer.cs">
+      <DependentUpon>repPeriodosPagoPagare.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\repReciboPago.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\repReciboPago.Designer.cs">
+      <DependentUpon>repReciboPago.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\repRecibosIndividuales.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\repRecibosIndividuales.Designer.cs">
+      <DependentUpon>repRecibosIndividuales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResumenDist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResumenDist.Designer.cs">
+      <DependentUpon>ResumenDist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SeleccionarSucursal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeleccionarSucursal.Designer.cs">
+      <DependentUpon>SeleccionarSucursal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="Subirbonos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Subirbonos.Designer.cs">
+      <DependentUpon>Subirbonos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sucursales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sucursales.Designer.cs">
+      <DependentUpon>Sucursales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuarios.Designer.cs">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ValesAsignados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ValesAsignados.Designer.cs">
+      <DependentUpon>ValesAsignados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="valesdariossucursalnazas.cs" />
+    <Compile Include="ValesDelDia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ValesDelDia.Designer.cs">
+      <DependentUpon>ValesDelDia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ValesDelDiaSucursales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ValesDelDiaSucursales.Designer.cs">
+      <DependentUpon>ValesDelDiaSucursales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="valesdiariossucursalcarlos.cs" />
+    <Compile Include="valesdiariossucursaldomingo.cs" />
+    <Compile Include="valesdiariossucursalfidel.cs" />
+    <Compile Include="valesdiariossucursaljardines.cs" />
+    <Compile Include="valesdiariossucursalnazas.cs" />
+    <Compile Include="valesdiariossucursalsantuario.cs" />
+    <Compile Include="valesdiriossucursalpopuar.cs" />
+    <Compile Include="ValesVirtualesGenerados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ValesVirtualesGenerados.Designer.cs">
+      <DependentUpon>ValesVirtualesGenerados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ValidacionA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ValidacionA.Designer.cs">
+      <DependentUpon>ValidacionA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ValidacionImprimir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ValidacionImprimir.Designer.cs">
+      <DependentUpon>ValidacionImprimir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Verificacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Verificacion.Designer.cs">
+      <DependentUpon>Verificacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WaitForm1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WaitForm1.Designer.cs">
+      <DependentUpon>WaitForm1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Whatsapp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Whatsapp.Designer.cs">
+      <DependentUpon>Whatsapp.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Actualizar.resx">
+      <DependentUpon>Actualizar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgregarUsuarioApp.resx">
+      <DependentUpon>AgregarUsuarioApp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Alertas.resx">
+      <DependentUpon>Alertas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AlertasApp.resx">
+      <DependentUpon>AlertasApp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ampliarplazo.resx">
+      <DependentUpon>ampliarplazo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsignarValeApp.resx">
+      <DependentUpon>AsignarValeApp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsignarVales.resx">
+      <DependentUpon>AsignarVales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Autorizacion.resx">
+      <DependentUpon>Autorizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="avisocobranza.rdlc" />
+    <EmbeddedResource Include="Bobeda.resx">
+      <DependentUpon>Bobeda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BonosSurtidos.resx">
+      <DependentUpon>BonosSurtidos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cajas.resx">
+      <DependentUpon>Cajas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cambiarstatus.resx">
+      <DependentUpon>cambiarstatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes.resx">
+      <DependentUpon>Clientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Colonias.resx">
+      <DependentUpon>Colonias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Comisiones.resx">
+      <DependentUpon>Comisiones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common.resx">
+      <DependentUpon>Common.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConsultaSaldo.resx">
+      <DependentUpon>ConsultaSaldo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CorteDeCaja.resx">
+      <DependentUpon>CorteDeCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CORTEDISTRIBUIDORES.resx">
+      <DependentUpon>CORTEDISTRIBUIDORES.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CuentasContabilidad.resx">
+      <DependentUpon>CuentasContabilidad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Descuentos.resx">
+      <DependentUpon>Descuentos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DescuentosGen.resx">
+      <DependentUpon>DescuentosGen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DiasFestivos.resx">
+      <DependentUpon>DiasFestivos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Distribuidoras.resx">
+      <DependentUpon>Distribuidoras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EstadoCuentaDistribuidora.resx">
+      <DependentUpon>EstadoCuentaDistribuidora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Excel.resx">
+      <DependentUpon>Excel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10.resx">
+      <DependentUpon>Form10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form11.resx">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form12.resx">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form13.resx">
+      <DependentUpon>Form13.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form4.resx">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form5.resx">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form6.resx">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form7.resx">
+      <DependentUpon>Form7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form8.resx">
+      <DependentUpon>Form8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form9.resx">
+      <DependentUpon>Form9.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAviso.resx">
+      <DependentUpon>FormAviso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDatosAbono.resx">
+      <DependentUpon>FormDatosAbono.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRecibos.resx">
+      <DependentUpon>FormRecibos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteRelacion.resx">
+      <DependentUpon>FormReporteRelacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormValesDia.resx">
+      <DependentUpon>FormValesDia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormValesDiaSucursales.resx">
+      <DependentUpon>FormValesDiaSucursales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormValesVirtuales.resx">
+      <DependentUpon>FormValesVirtuales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IngresosEgresos.resx">
+      <DependentUpon>IngresosEgresos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InteresCapitalporSucursal.resx">
+      <DependentUpon>InteresCapitalporSucursal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InteresCapitalRest.resx">
+      <DependentUpon>InteresCapitalRest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InteresCapitalxDist.resx">
+      <DependentUpon>InteresCapitalxDist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InteresCapRest2.resx">
+      <DependentUpon>InteresCapRest2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LiberarListadosApp.resx">
+      <DependentUpon>LiberarListadosApp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LiquidarPrestamo.resx">
+      <DependentUpon>LiquidarPrestamo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListadoClientes.resx">
+      <DependentUpon>ListadoClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="listadodist.resx">
+      <DependentUpon>listadodist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CanjearVale.resx">
+      <DependentUpon>CanjearVale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MontoVale.resx">
+      <DependentUpon>MontoVale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="movimientobobeda.resx">
+      <DependentUpon>movimientobobeda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="niveles.resx">
+      <DependentUpon>niveles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nivelesdistribuidoras.resx">
+      <DependentUpon>nivelesdistribuidoras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pagares.resx">
+      <DependentUpon>Pagares.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PagaresEntregados.resx">
+      <DependentUpon>PagaresEntregados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PagosAbonos.resx">
+      <DependentUpon>PagosAbonos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pagosyabonos.resx">
+      <DependentUpon>pagosyabonos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Poliza.resx">
+      <DependentUpon>Poliza.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Principal.resx">
+      <DependentUpon>Principal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="PRUEBAAAA.resx">
+      <DependentUpon>PRUEBAAAA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RecibosPagos.resx">
+      <DependentUpon>RecibosPagos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegresarPagareNormal.resx">
+      <DependentUpon>RegresarPagareNormal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RelacionRecibosDist.resx">
+      <DependentUpon>RelacionRecibosDist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RelacionRecibosExpedidos.resx">
+      <DependentUpon>RelacionRecibosExpedidos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="relacionrecibosxsucursal.resx">
+      <DependentUpon>relacionrecibosxsucursal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report1.rdlc" />
+    <EmbeddedResource Include="Report10.rdlc" />
+    <EmbeddedResource Include="Report11.rdlc" />
+    <EmbeddedResource Include="Report12.rdlc" />
+    <EmbeddedResource Include="Report13.rdlc" />
+    <EmbeddedResource Include="Report14.rdlc" />
+    <EmbeddedResource Include="Report15.rdlc" />
+    <EmbeddedResource Include="Report16.rdlc" />
+    <EmbeddedResource Include="Report17.rdlc" />
+    <EmbeddedResource Include="Report18.rdlc" />
+    <EmbeddedResource Include="Report19.rdlc" />
+    <EmbeddedResource Include="Report2.rdlc" />
+    <EmbeddedResource Include="Report20.rdlc" />
+    <EmbeddedResource Include="Report21.rdlc" />
+    <EmbeddedResource Include="Report22.rdlc" />
+    <EmbeddedResource Include="Report23.rdlc" />
+    <EmbeddedResource Include="Report24.rdlc" />
+    <EmbeddedResource Include="Report25.rdlc" />
+    <EmbeddedResource Include="Report26.rdlc" />
+    <EmbeddedResource Include="Report27.rdlc" />
+    <EmbeddedResource Include="Report28.rdlc" />
+    <EmbeddedResource Include="Report3.rdlc" />
+    <EmbeddedResource Include="Report4.rdlc" />
+    <EmbeddedResource Include="Report5.rdlc" />
+    <EmbeddedResource Include="Report6.rdlc" />
+    <EmbeddedResource Include="Report7.rdlc" />
+    <EmbeddedResource Include="Report8.rdlc" />
+    <EmbeddedResource Include="Report9.rdlc" />
+    <EmbeddedResource Include="Reporteador.resx">
+      <DependentUpon>Reporteador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteBobeda.resx">
+      <DependentUpon>ReporteBobeda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteBobedaRDLC.rdlc" />
+    <EmbeddedResource Include="ReporteCaja.resx">
+      <DependentUpon>ReporteCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteIngresoEgreso.resx">
+      <DependentUpon>ReporteIngresoEgreso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportePEntregados.resx">
+      <DependentUpon>ReportePEntregados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteRecibosXSucursal.resx">
+      <DependentUpon>ReporteRecibosXSucursal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTERelacionRecibosDist.resx">
+      <DependentUpon>REPORTERelacionRecibosDist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteResumenDist.resx">
+      <DependentUpon>ReporteResumenDist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\repCorteCaja.resx">
+      <DependentUpon>repCorteCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\repEstadoDeCuentaDistribuidora.resx">
+      <DependentUpon>repEstadoDeCuentaDistribuidora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\repMovimientosCaja.resx">
+      <DependentUpon>repMovimientosCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\repPeriodosPagoPagare.resx">
+      <DependentUpon>repPeriodosPagoPagare.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\repReciboPago.resx">
+      <DependentUpon>repReciboPago.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\repRecibosIndividuales.resx">
+      <DependentUpon>repRecibosIndividuales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ResumenDist.resx">
+      <DependentUpon>ResumenDist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeleccionarSucursal.resx">
+      <DependentUpon>SeleccionarSucursal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Subirbonos.resx">
+      <DependentUpon>Subirbonos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sucursales.resx">
+      <DependentUpon>Sucursales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios.resx">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ValesAsignados.resx">
+      <DependentUpon>ValesAsignados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ValesDelDia.resx">
+      <DependentUpon>ValesDelDia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ValesDelDiaSucursales.resx">
+      <DependentUpon>ValesDelDiaSucursales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ValesVirtualesGenerados.resx">
+      <DependentUpon>ValesVirtualesGenerados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ValidacionA.resx">
+      <DependentUpon>ValidacionA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ValidacionImprimir.resx">
+      <DependentUpon>ValidacionImprimir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Verificacion.resx">
+      <DependentUpon>Verificacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WaitForm1.resx">
+      <DependentUpon>WaitForm1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Whatsapp.resx">
+      <DependentUpon>Whatsapp.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="credentials.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="dsDatos.xsc">
+      <DependentUpon>dsDatos.xsd</DependentUpon>
+    </None>
+    <None Include="dsDatos.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>dsDatos1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsDatos.xss">
+      <DependentUpon>dsDatos.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\CorteCaja.datosppersonales.datasource" />
+    <None Include="Properties\DataSources\CorteDistribuidor.DatosAvisoC.datasource" />
+    <None Include="Properties\DataSources\DatoPagosAbonos.datasource" />
+    <None Include="Properties\DataSources\DatosBobeda.datasource" />
+    <None Include="Properties\DataSources\Datosbonos.datasource" />
+    <None Include="Properties\DataSources\Datosbonosasignados.datasource" />
+    <None Include="Properties\DataSources\Datosbonoscanjedos.datasource" />
+    <None Include="Properties\DataSources\Datosbonosgenerales.datasource" />
+    <None Include="Properties\DataSources\datoscajaegreso.datasource" />
+    <None Include="Properties\DataSources\Datoscajas.datasource" />
+    <None Include="Properties\DataSources\DatosCapitalInteresxDist.datasource" />
+    <None Include="Properties\DataSources\Datoscapitalrestante.datasource" />
+    <None Include="Properties\DataSources\DatosIngresosEgresos.datasource" />
+    <None Include="Properties\DataSources\DatosInteresCapital2.datasource" />
+    <None Include="Properties\DataSources\DatosLiquidar.datasource" />
+    <None Include="Properties\DataSources\DatosMovimientos.datasource" />
+    <None Include="Properties\DataSources\DatosPagareEntregados.datasource" />
+    <None Include="Properties\DataSources\Datospagosabonos.datasource" />
+    <None Include="Properties\DataSources\DatosRelacionRecibosDist.datasource" />
+    <None Include="Properties\DataSources\datosRelacionReporte.datasource" />
+    <None Include="Properties\DataSources\datosrelacionxsucursal.datasource" />
+    <None Include="Properties\DataSources\DatosResumenDist.datasource" />
+    <None Include="Properties\DataSources\datosValesdiarios.datasource" />
+    <None Include="Properties\DataSources\datosValesdiarioscarlos.datasource" />
+    <None Include="Properties\DataSources\DatosValesdiariosSucGenerales.datasource" />
+    <None Include="Properties\DataSources\DatosValeVirtuales.datasource" />
+    <None Include="Properties\DataSources\valesdiariossucursalcarlos.datasource" />
+    <None Include="Properties\DataSources\valesdiariossucursaldomingo.datasource" />
+    <None Include="Properties\DataSources\valesdiariossucursalfidel.datasource" />
+    <None Include="Properties\DataSources\valesdiariossucursaljardines.datasource" />
+    <None Include="Properties\DataSources\valesdiariossucursalnazas.datasource" />
+    <None Include="Properties\DataSources\valesdiariossucursalsantuario.datasource" />
+    <None Include="Properties\DataSources\valesdiriossucursalpopuar.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="get_cash.ico" />
+    <Content Include="ico.ico" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Reportes\RENTIA\" />
+    <Folder Include="Reportes\XML\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6.1 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

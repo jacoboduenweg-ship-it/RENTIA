@@ -1,0 +1,79 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="EstadoDeCuenta" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="EstadoDeCuenta" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DatosEncabezado">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DatosDistribuidora" type="xs:string" minOccurs="0" />
+              <xs:element name="LimiteCredito" type="xs:double" minOccurs="0" />
+              <xs:element name="CreditoDisponible" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Comisiones">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DIAS" type="xs:string" minOccurs="0" />
+              <xs:element name="PORCENTAJE" type="xs:string" minOccurs="0" />
+              <xs:element name="PAGO_CLIENTES" type="xs:string" minOccurs="0" />
+              <xs:element name="PAGO_PERSONAL" type="xs:string" minOccurs="0" />
+              <xs:element name="PAGO_TOTAL" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idcliente" type="xs:int" minOccurs="0" />
+              <xs:element name="nombre" type="xs:string" minOccurs="0" />
+              <xs:element name="idpagare" type="xs:int" minOccurs="0" />
+              <xs:element name="pagare" type="xs:int" minOccurs="0" />
+              <xs:element name="vale" type="xs:string" minOccurs="0" />
+              <xs:element name="sucursal" type="xs:string" minOccurs="0" />
+              <xs:element name="idcliente1" type="xs:int" minOccurs="0" />
+              <xs:element name="nombrecliente" type="xs:string" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="vencimiento" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="numquincenas" type="xs:int" minOccurs="0" />
+              <xs:element name="numpago" type="xs:short" minOccurs="0" />
+              <xs:element name="prestamo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="totalprestamo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="pagado" type="xs:double" minOccurs="0" />
+              <xs:element name="saldo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="pagominimo" type="xs:int" minOccurs="0" />
+              <xs:element name="fechapago" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="tipo" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table2">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idcliente" type="xs:int" minOccurs="0" />
+              <xs:element name="nombre" type="xs:string" minOccurs="0" />
+              <xs:element name="idpagare" type="xs:int" minOccurs="0" />
+              <xs:element name="pagare" type="xs:int" minOccurs="0" />
+              <xs:element name="vale" type="xs:string" minOccurs="0" />
+              <xs:element name="sucursal" type="xs:string" minOccurs="0" />
+              <xs:element name="idcliente1" type="xs:int" minOccurs="0" />
+              <xs:element name="nombrecliente" type="xs:string" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="vencimiento" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="numquincenas" type="xs:int" minOccurs="0" />
+              <xs:element name="numpago" type="xs:short" minOccurs="0" />
+              <xs:element name="prestamo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="totalprestamo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="pagado" type="xs:double" minOccurs="0" />
+              <xs:element name="saldo" type="xs:decimal" minOccurs="0" />
+              <xs:element name="pagominimo" type="xs:int" minOccurs="0" />
+              <xs:element name="fechapago" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="tipo" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

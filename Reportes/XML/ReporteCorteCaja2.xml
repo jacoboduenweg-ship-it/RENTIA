@@ -1,0 +1,43 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="CorteCaja" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="CorteCaja" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="CorteCaja">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdCorte" type="xs:string" minOccurs="0" />
+              <xs:element name="Usuario" type="xs:string" minOccurs="0" />
+              <xs:element name="Sucursal" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaCorte" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="SaldoInicial" type="xs:double" minOccurs="0" />
+              <xs:element name="SaldoFinal" type="xs:double" minOccurs="0" />
+              <xs:element name="EgresosEfectivo" type="xs:double" minOccurs="0" />
+              <xs:element name="IngresosEfectivo" type="xs:double" minOccurs="0" />
+              <xs:element name="TotalVales" type="xs:double" minOccurs="0" />
+              <xs:element name="Total" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idempresa" type="xs:short" minOccurs="0" />
+              <xs:element name="idcortecaja" type="xs:int" minOccurs="0" />
+              <xs:element name="idsucursal" type="xs:short" minOccurs="0" />
+              <xs:element name="fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="idcaja" type="xs:short" minOccurs="0" />
+              <xs:element name="iddetalle" type="xs:short" minOccurs="0" />
+              <xs:element name="cantidad" type="xs:decimal" minOccurs="0" />
+              <xs:element name="moneda" type="xs:decimal" minOccurs="0" />
+              <xs:element name="tipomoneda" type="xs:short" minOccurs="0" />
+              <xs:element name="status" type="xs:string" minOccurs="0" />
+              <xs:element name="ultimamodificacion" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="dollar" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
